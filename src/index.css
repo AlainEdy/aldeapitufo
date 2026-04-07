@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* THEME GLOBAL */
+@theme {
+  /* FONT */
+  --font-sans: "Space Grotesk", sans-serif;
+
+  /* COLORES BASE */
+  --color-dorado: #C9A84C;
+  --color-doradooscuro: #2C2920;
+
+  --color-texto: #4A5068;
+  --color-borde: #373D4A;
+
+  --color-fondo: #1A1D22;
+  --color-fondoclaro: #141619;
+  --color-fondooscuro: #0C0D0F;
+}
